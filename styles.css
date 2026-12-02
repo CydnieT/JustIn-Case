@@ -44,3 +44,36 @@
 .coming-soon{display:inline-block;margin-top:22px;color:#756c5e;font-size:11px;font-weight:700}
 @media(max-width:800px){.needs-groups,.resource-grid{grid-template-columns:1fr}.mission-principles{grid-template-columns:1fr}}
 @media(max-width:480px){.need-checks{grid-template-columns:1fr}.list-tools{padding:20px}}
+
+
+/* 14 Gates guided experience */
+.gates-section{background:#f7f4ed}
+.gates-layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:32px;align-items:start;margin:42px auto 0;max-width:1120px}
+.gates-index{position:sticky;top:105px;padding:22px;background:#ece9df;border:1px solid #ded5c6}
+.gates-index ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:4px}
+.gate-tab{width:100%;display:flex;gap:13px;align-items:center;text-align:left;border:0;background:transparent;padding:10px 9px;color:var(--forest);font:600 11px "DM Sans";letter-spacing:1px;cursor:pointer}
+.gate-tab span{color:#9b7845;font-size:10px}
+.gate-tab:hover,.gate-tab.is-active{background:#fffdf8;color:#8b6b3f}
+.gate-panel{padding:clamp(24px,4vw,48px);background:#fffdf8;border:1px solid #e2dbce;box-shadow:0 16px 44px rgba(30,39,32,.06)}
+.gate-progress{display:flex;justify-content:space-between;font-size:9px;letter-spacing:1.8px;color:#8d744e;font-weight:700}
+.gate-progress-track{height:3px;background:#e9e4d9;margin:10px 0 35px}
+.gate-progress-track span{display:block;height:100%;background:#b28d5c;transition:width .2s ease}
+.gate-panel h3{font:500 clamp(38px,5vw,58px)/1 "Playfair Display",serif;color:var(--forest);margin:13px 0}
+.gate-line{font:italic 20px "Playfair Display",serif;color:#9a784b;margin-bottom:30px}
+.gate-copy{padding:20px 0;border-top:1px solid #eee9df}
+.gate-copy h4,.gate-next-step h4{font:600 10px "DM Sans";letter-spacing:2px;text-transform:uppercase;color:#9a784b;margin:0 0 10px}
+.gate-copy p,.gate-copy li,.gate-next-step p{font-size:13px;color:#59645d}
+.gate-copy ul{padding-left:18px;margin-bottom:0}
+.gate-copy li{margin:7px 0}
+.gate-next-step{padding:20px;background:#f0eee7;margin:18px 0 25px}
+.gate-next-step p{margin:0}
+.gate-journal-label{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:11px;font-weight:700;margin-bottom:8px}
+.gate-journal-label span{font-size:9px;color:#7b817b;font-weight:400}
+#gateJournal{width:100%;padding:14px;border:1px solid #ddd8ce;background:white;font:13px/1.6 "DM Sans";resize:vertical}
+.gate-controls{display:flex;justify-content:space-between;gap:12px;margin-top:18px}
+.gate-controls button:disabled{opacity:.4;cursor:not-allowed}
+.gate-footnote,.gates-safety{font-size:10px;color:#727b73;margin:18px 0 0}
+.gates-safety{max-width:900px;margin:26px auto 0;text-align:center}
+.gates-safety a{font-weight:700;text-decoration:underline}
+@media(max-width:800px){.gates-layout{grid-template-columns:1fr;gap:14px}.gates-index{position:static;padding:14px}.gates-index ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}.gate-tab{padding:9px 7px;font-size:10px}.gate-panel{padding:24px 18px}.gate-journal-label{display:block}.gate-journal-label span{display:block;margin-top:4px}}
+@media(max-width:420px){.gates-index ol{grid-template-columns:1fr 1fr}.gate-controls{flex-direction:column}.gate-controls button{width:100%}}

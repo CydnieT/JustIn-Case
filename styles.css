@@ -14,3 +14,33 @@
 .essentials-feature p{max-width:390px;color:var(--muted);font-size:14px}
 .site-header .brand{white-space:nowrap}
 @media(max-width:800px){.hero-art{min-height:0;height:auto}.essentials-feature{grid-template-columns:1fr;gap:20px;padding:12px}.essentials-feature img{aspect-ratio:1.35}.brand small{font-size:7px;letter-spacing:1px}}
+
+
+/* Integrated JustIn Case planning, resource and community-care sections */
+.essentials-list{background:#f0eee7}
+.needs-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:36px 0 22px}
+.need-group{padding:24px;background:#fbf9f4;border:1px solid #e2dbce}
+.need-group h3{font:500 25px "Playfair Display",serif;margin:7px 0 16px;color:var(--forest)}
+.need-group .group-icon{color:#ad8a5d;font-size:19px}
+.need-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.need-check{display:flex;gap:9px;align-items:flex-start;font-size:12px;color:var(--ink);line-height:1.4}
+.need-check input{accent-color:var(--forest);margin-top:3px}
+.list-tools{max-width:760px;padding:28px;background:#fbf9f4;border:1px solid #e2dbce}
+.list-tools label{display:block;font-size:11px;font-weight:700;margin-bottom:8px}
+.list-tools textarea{width:100%;padding:13px;border:1px solid #ddd8ce;background:white;font:13px "DM Sans";resize:vertical}
+.list-actions{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0}
+.button-outline{background:transparent;color:var(--forest);border:1px solid #a99a83}
+.local-resources{background:#e6ebe3}
+.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:38px}
+.resource-card{padding:27px;background:#fbf9f4;border:1px solid #d9dfd5}
+.resource-tag{font-size:9px;letter-spacing:2px;color:#9b7845;font-weight:700}
+.resource-card h3{font:500 25px "Playfair Display",serif;margin:10px 0}
+.resource-card p{font-size:13px;color:var(--muted);min-height:60px}
+.resource-card a{display:inline-block;margin:7px 14px 0 0;font-size:12px;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:var(--forest)}
+.mission-principles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:32px auto;max-width:850px;text-align:left}
+.mission-principles article{padding:18px;border:1px solid rgba(242,234,220,.2);background:rgba(255,255,255,.035)}
+.mission-principles h3{font:22px "Playfair Display",serif;margin:0 0 6px;color:var(--gold)}
+.mission-principles p{font-size:12px;color:#d0d8d1;margin:0}
+.coming-soon{display:inline-block;margin-top:22px;color:#756c5e;font-size:11px;font-weight:700}
+@media(max-width:800px){.needs-groups,.resource-grid{grid-template-columns:1fr}.mission-principles{grid-template-columns:1fr}}
+@media(max-width:480px){.need-checks{grid-template-columns:1fr}.list-tools{padding:20px}}

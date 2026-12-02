@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">JustIn Case care essentials</title><desc id="desc">A thoughtfully packed black travel bag with folded cream and burgundy blankets, personal care supplies, and botanical roses in a midnight garden setting.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171411"/><stop offset=".55" stop-color="#24201a"/><stop offset="1" stop-color="#0d100e"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#a9824e" stop-opacity=".42"/><stop offset="1" stop-color="#a9824e" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bag" x2="0" y2="1"><stop stop-color="#39332b"/><stop offset="1" stop-color="#151513"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f0d5a0"/><stop offset="1" stop-color="#987347"/></linearGradient>
+ <linearGradient id="fabric" x2="0" y2="1"><stop stop-color="#f1e7d6"/><stop offset="1" stop-color="#bdb09c"/></linearGradient>
+ <linearGradient id="wine" x2="0" y2="1"><stop stop-color="#793e48"/><stop offset="1" stop-color="#321b24"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect width="1200" height="820" fill="url(#bg)"/><ellipse cx="620" cy="410" rx="550" ry="370" fill="url(#glow)"/>
+<path d="M0 670 Q300 630 600 675 T1200 660 V820 H0Z" fill="#100f0d"/>
+<g opacity=".5" fill="none" stroke="#78806a" stroke-width="5"><path d="M65 700Q115 550 60 420Q25 345 85 260M85 500Q180 445 182 350M70 570Q10 520 20 455M1090 650Q1005 510 1105 370Q1140 315 1090 235M1080 510Q980 440 980 355"/></g>
+<g fill="#7f7561" opacity=".65"><ellipse cx="86" cy="365" rx="23" ry="57" transform="rotate(-35 86 365)"/><ellipse cx="145" cy="418" rx="21" ry="53" transform="rotate(45 145 418)"/><ellipse cx="1085" cy="360" rx="23" ry="57" transform="rotate(35 1085 360)"/><ellipse cx="1015" cy="425" rx="20" ry="52" transform="rotate(-42 1015 425)"/></g>
+<ellipse cx="600" cy="710" rx="400" ry="45" fill="#000" opacity=".65" filter="url(#shadow)"/>
+<!-- folded comfort blanket -->
+<path d="M150 600Q170 535 255 530L510 555Q550 570 535 640L520 685H165Q130 650 150 600Z" fill="url(#fabric)"/>
+<path d="M160 625Q250 600 350 628T530 622L520 685H165Z" fill="#c8bba7"/>
+<path d="M170 650Q280 630 510 652" stroke="#8d806e" stroke-width="4" opacity=".5" fill="none"/>
+<path d="M190 560Q270 545 360 565T520 570" stroke="#fff8ed" stroke-width="5" opacity=".45" fill="none"/>
+<!-- bag body -->
+<path d="M350 365Q350 330 390 315L800 315Q850 330 855 380L900 655Q900 690 860 700H330Q290 690 300 650Z" fill="url(#bag)" stroke="#806748" stroke-width="5"/>
+<path d="M435 330V260Q435 160 600 160Q765 160 765 260V330" fill="none" stroke="#a88a5c" stroke-width="24" stroke-linecap="round"/>
+<path d="M452 326V270Q452 180 600 180Q748 180 748 270V326" fill="none" stroke="#24221e" stroke-width="12" stroke-linecap="round"/>
+<path d="M330 430H875" stroke="#b18b5a" stroke-width="7"/><path d="M335 442H870" stroke="#4b3b2a" stroke-width="3"/>
+<rect x="565" y="415" width="125" height="102" rx="8" fill="#1b1916" stroke="url(#gold)" stroke-width="3"/>
+<text x="627" y="458" text-anchor="middle" fill="#e7d5b5" font-family="Georgia,serif" font-size="26" letter-spacing="5">JUST</text><text x="627" y="489" text-anchor="middle" fill="#e7d5b5" font-family="Georgia,serif" font-size="26" letter-spacing="5">IN CASE</text>
+<!-- toiletries and pouch -->
+<rect x="720" y="480" width="68" height="150" rx="16" fill="#c9bca6"/><rect x="738" y="450" width="32" height="40" rx="6" fill="#a88759"/>
+<rect x="800" y="520" width="55" height="108" rx="14" fill="#6d4a42"/><rect x="812" y="490" width="30" height="36" rx="5" fill="#d0b27f"/>
+<rect x="600" y="555" width="150" height="95" rx="15" fill="#171614" stroke="#ad8c60" stroke-width="3"/><path d="M640 602H710" stroke="#c7a879" stroke-width="4"/>
+<!-- burgundy blanket -->
+<path d="M830 615Q900 560 1000 595Q1080 620 1060 690Q1045 735 965 730L840 700Q800 675 830 615Z" fill="url(#wine)"/>
+<path d="M850 632Q930 610 1040 658M840 662Q930 645 1050 690" stroke="#a66c70" stroke-width="4" opacity=".55" fill="none"/>
+<!-- roses -->
+<g transform="translate(175 260)"><path d="M0 80Q-25 5 35 -30M18 45Q80 10 90 -25" stroke="#6d8063" stroke-width="7" fill="none"/><g fill="#7b3945"><circle cx="30" cy="0" r="38"/><circle cx="3" cy="-22" r="23"/><circle cx="59" cy="-25" r="25"/><circle cx="34" cy="-40" r="25"/></g><g fill="#b97877"><path d="M8 -12Q30 -48 56 -10Q38 15 8 -12Z"/><path d="M30 -3Q60 -30 70 4Q46 25 30 -3Z"/></g></g>
+<g transform="translate(1010 245) scale(.8)"><path d="M0 90Q-25 5 35 -30M18 45Q80 10 90 -25" stroke="#6d8063" stroke-width="7" fill="none"/><g fill="#773744"><circle cx="30" cy="0" r="38"/><circle cx="3" cy="-22" r="23"/><circle cx="59" cy="-25" r="25"/><circle cx="34" cy="-40" r="25"/></g><g fill="#bd8580"><path d="M8 -12Q30 -48 56 -10Q38 15 8 -12Z"/><path d="M30 -3Q60 -30 70 4Q46 25 30 -3Z"/></g></g>
+<g fill="none" stroke="#b89969" opacity=".65"><path d="M42 52H1158M42 768H1158" stroke-width="1"/><path d="M55 52V85M1145 52V85M55 735V768M1145 735V768" stroke-width="2"/></g>
+<text x="600" y="100" text-anchor="middle" fill="#c9aa7b" font-family="Georgia,serif" font-size="19" letter-spacing="8">CARE WITHOUT CONDITIONS</text>
+</svg>
